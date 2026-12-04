@@ -1,0 +1,3 @@
+1. MerkleTicket 배포주소(CA) : 0x9992a88a9A6f947E3BA2E0211E85aADBeb1d146F
+2. 검증 성공 트랜잭션 주소(Hash) : 0xa2de994fb7f20b7aeacc4cbc92fe389b5a7d361c543edede710153fb9c8c2166
+3. 검증 실패 트랜잭션 주소(Hash) : 0x8ead67b56b3946ce354e9c462d668dcb2a659a867778ad1b47c015d67ffa9de5
